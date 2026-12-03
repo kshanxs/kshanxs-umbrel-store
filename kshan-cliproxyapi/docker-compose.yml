@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1/*,/v1beta/*"
 
   web:
-    image: eceasy/cli-proxy-api:v8.1.12@sha256:10faff67f15cc75e31e1720254789dc165ab4b933b51de5cfd43d1212ae14a83
+    image: eceasy/cli-proxy-api:v8.1.14@sha256:45f5b4c230f05634ff96f6cf59dfd30b12a4d01254256339dbafeb64a35ae453
     restart: on-failure
     stop_grace_period: 30s
     environment:
