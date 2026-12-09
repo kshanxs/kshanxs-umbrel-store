@@ -10,7 +10,7 @@ services:
     # All code ships inside this image. The release workflow updates this line
     # (Umbrel updates only copy this file, umbrel-app.yml and hooks).
     # app-source: 3710b0051ce706d4
-    image: kshanxs/gp-sync:1.9.5@sha256:b7e9e689ed54d5e0ce91afe7ab612755f6976249455557bff7a0b335a5552cf1
+    image: kshanxs/gp-sync:1.9.6@sha256:20f76fd469108b1431256ea52078522b5014bc48f00d252325ad8c2aae7389e3
     restart: on-failure
     stop_grace_period: 20s
     environment:
