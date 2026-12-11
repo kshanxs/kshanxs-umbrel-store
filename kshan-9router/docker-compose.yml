@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/v1/*"
 
   web:
-    image: decolua/9router:0.5.131@sha256:b8afcc9ae342949402275da1ce9bc0b0de3c5068fd9c02f45169fd7ddc2dc3aa
+    image: decolua/9router:0.6.1@sha256:1490de1ceac4e4f24b2ef7b17cd6b1100f9438868f4f23e9329fadc543785b84
     restart: on-failure
     stop_grace_period: 30s
     env_file:
