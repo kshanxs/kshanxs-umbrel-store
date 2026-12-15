@@ -2,9 +2,9 @@ manifestVersion: 1
 id: kshan-downloads-keeper
 category: media
 name: Downloads Keeper
-version: "1.0.0"
+version: "1.0.1"
 tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
-icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.0
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.1
 description: >-
   Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
   to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
@@ -20,7 +20,8 @@ description: >-
 
   Also included: Recyclarr, which syncs TRaSH Guides quality profiles and naming into Radarr and
   Sonarr every night, and a login for Transmission on port 9092 so phone apps can reach it over
-  Tailscale.
+  Tailscale. Port 9092 is plain HTTP and open on your home network too, so the login is not
+  encrypted there: use it over Tailscale, and never forward the port to the internet.
 
 
   Radarr, Sonarr and Prowlarr API keys are found by themselves. Open the app to see its status and
@@ -47,7 +48,11 @@ backupIgnore:
   - data/recyclarr/resources/*
   - data/recyclarr/logs/*
 releaseNotes: >-
-  First release as an Umbrel app, with its own status page and settings, API keys found by
-  themselves, and the Transmission phone login set on the page.
+  Fixes from a review of 1.0.0. After seeding, a torrent's files are deleted only when the library
+  has a copy of every one, so an unimported subtitle or episode stays in Torrents and the report
+  lists it. Leftovers after a pyLoad import move to Files instead of being deleted. The report in
+  Downloads can no longer be used to read or overwrite the app's files. Media/Movies and Media/TV are
+  created on a fresh install. The phone password is capped at 256 bytes. A damaged state.json no
+  longer stops the app. Port 9092 is plain HTTP: use it over Tailscale.
 submitter: kshanxs
 submission: https://github.com/kshanxs/kshanxs-umbrel-store

@@ -8,6 +8,11 @@ Downloads Keeper keeps your Umbrel **Downloads** folder sorted: movies go to Rad
 Sonarr, which file them for Jellyfin. It includes Recyclarr (TRaSH Guides profiles) and a login for
 Transmission on port 9092 so phone apps can reach it.
 
+Port 9092 is plain HTTP on every network the Umbrel is on, the home network included: the login crosses
+the network unencrypted. Use it over Tailscale, which encrypts it, and never forward the port to the
+internet. Umbrel's compose could bind the port to one address only, but the app would then fail to start
+whenever that address (such as the Tailscale one) is not up yet, so the port stays on all interfaces.
+
 - `exports.sh` reads the Radarr, Sonarr and Prowlarr API keys from their `config.xml` when the app
   starts, and tells the keeper whether qBittorrent is installed.
 - `hooks/pre-start` makes the data folders owned by user 1000 before Docker would create them as root.
