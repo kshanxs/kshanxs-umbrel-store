@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.3
+
+- Downloads Keeper 1.0.4, built on 1.0.3: a page that explains itself. It shows how the apps connect
+  and whether each answers, what needs you with why and where to fix it, and recent activity in plain
+  sentences. On a phone Needs you comes first and the apps fold into a short list. An entry under Needs
+  you clears once its torrent has left Transmission or its download is gone.
+
 ## 1.1.2
 
 - Downloads Keeper 1.0.3, with fixes from reviews of 1.0.1 and 1.0.2 (1.0.2 was never offered here).

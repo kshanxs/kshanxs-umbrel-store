@@ -9,7 +9,7 @@ Apps that aren't in the official Umbrel App Store, packaged to install and updat
 
 [![Check store](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/check.yml/badge.svg)](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/check.yml)
 [![Update apps](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/update-apps.yml/badge.svg)](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/update-apps.yml)
-![Store](https://img.shields.io/badge/store-1.1.2-6d5dfc)
+![Store](https://img.shields.io/badge/store-1.1.3-6d5dfc)
 ![Apps](https://img.shields.io/badge/apps-4-6d5dfc)
 ![umbrelOS](https://img.shields.io/badge/umbrelOS-1.x-5351FB)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
