@@ -2,9 +2,9 @@ manifestVersion: 1
 id: kshan-downloads-keeper
 category: media
 name: Downloads Keeper
-version: "1.0.1"
+version: "1.0.2"
 tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
-icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.1
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.2
 description: >-
   Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
   to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
@@ -48,11 +48,13 @@ backupIgnore:
   - data/recyclarr/resources/*
   - data/recyclarr/logs/*
 releaseNotes: >-
-  Fixes from a review of 1.0.0. After seeding, a torrent's files are deleted only when the library
-  has a copy of every one, so an unimported subtitle or episode stays in Torrents and the report
-  lists it. Leftovers after a pyLoad import move to Files instead of being deleted. The report in
-  Downloads can no longer be used to read or overwrite the app's files. Media/Movies and Media/TV are
-  created on a fresh install. The phone password is capped at 256 bytes. A damaged state.json no
-  longer stops the app. Port 9092 is plain HTTP: use it over Tailscale.
+  Fixes from a review of 1.0.1. Media/Movies and Media/TV are made on every run, even while the
+  other apps are still starting, and a settings check that failed runs again a minute later instead
+  of an hour later. A pyLoad download is never moved while Radarr or Sonarr is still importing it,
+  and a slow import is no longer reported as done. Symlinks in Downloads are never followed: a
+  symlink in Media does not count as a copy of a torrent's file, and a download holding symlinks is
+  not handed to Radarr or Sonarr. Large files are no longer read in full to compare them; the
+  torrent's copy is kept instead. The phone password limit is stated in bytes, and DRY_RUN keeps no
+  state.
 submitter: kshanxs
 submission: https://github.com/kshanxs/kshanxs-umbrel-store

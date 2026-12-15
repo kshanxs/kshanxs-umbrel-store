@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2
+
+- Downloads Keeper 1.0.2, with fixes from a review of 1.0.1. Media/Movies and Media/TV are made on
+  every run, even while the other apps are starting, and a failed settings check runs again a minute
+  later. Nothing is moved while Radarr or Sonarr is still importing it. Symlinks in Downloads are never
+  followed. Large same-name files are no longer read in full; the torrent's copy is kept. The phone
+  password limit is stated in bytes, and DRY_RUN keeps no state.
+
 ## 1.1.1
 
 - Downloads Keeper 1.0.1, with fixes from a review of 1.0.0. After seeding, a torrent's files are
