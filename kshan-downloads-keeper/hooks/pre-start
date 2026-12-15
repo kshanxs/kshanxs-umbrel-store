@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Make the data folders before Docker would create them as root: the keeper and Recyclarr run as 1000.
+APP_DIR="$(readlink -f "$(dirname "${BASH_SOURCE[0]}")/..")"
+DATA="${APP_DIR}/data"
+mkdir -p "${DATA}/recyclarr" "${DATA}/transmission-remote"
+chown 1000:1000 "${DATA}" "${DATA}/recyclarr" "${DATA}/transmission-remote"
+exit 0

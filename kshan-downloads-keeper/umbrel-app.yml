@@ -1,0 +1,53 @@
+manifestVersion: 1
+id: kshan-downloads-keeper
+category: media
+name: Downloads Keeper
+version: "1.0.0"
+tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.0
+description: >-
+  Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
+  to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
+  as hardlinks, so a seeding torrent takes no extra space. Executables in movie torrents (common
+  malware) are unticked, seeding stops at ratio 2 or after 7 days, and finished pyLoad downloads are
+  imported or moved into Files.
+
+
+  Every hour it puts back settings that Umbrel's media-app set-up can reset (download folders, root
+  folders, Radarr and Sonarr downloading through Transmission) and writes Keeper report.md in Downloads:
+  what needs a look, space used, old files and recent activity. It never deletes your files.
+
+
+  Also included: Recyclarr, which syncs TRaSH Guides quality profiles and naming into Radarr and
+  Sonarr every night, and a login for Transmission on port 9092 so phone apps can reach it over
+  Tailscale.
+
+
+  Radarr, Sonarr and Prowlarr API keys are found by themselves. Open the app to see its status and
+  the latest report, add a Jellyfin key, and set the phone login for Transmission.
+
+
+  qBittorrent torrents are never touched: keep it for programs, games and music.
+developer: kshanxs
+website: https://github.com/kshanxs/downloads-keeper
+dependencies:
+  - transmission
+  - radarr
+  - sonarr
+permissions:
+  - STORAGE_DOWNLOADS
+repo: https://github.com/kshanxs/downloads-keeper
+support: https://github.com/kshanxs/downloads-keeper/issues
+port: 9097
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+backupIgnore:
+  - data/recyclarr/resources/*
+  - data/recyclarr/logs/*
+releaseNotes: >-
+  First release as an Umbrel app, with its own status page and settings, API keys found by
+  themselves, and the Transmission phone login set on the page.
+submitter: kshanxs
+submission: https://github.com/kshanxs/kshanxs-umbrel-store

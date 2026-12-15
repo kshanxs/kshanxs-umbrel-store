@@ -1,0 +1,5 @@
+# Read by .github/scripts/update_apps.py to bring this app up to its newest release.
+image: ghcr.io/kshanxs/downloads-keeper
+service: web
+releases: https://github.com/kshanxs/downloads-keeper/releases
+changelog: https://raw.githubusercontent.com/kshanxs/downloads-keeper/main/CHANGELOG.md

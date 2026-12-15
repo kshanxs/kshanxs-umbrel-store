@@ -9,8 +9,8 @@ Apps that aren't in the official Umbrel App Store, packaged to install and updat
 
 [![Check store](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/check.yml/badge.svg)](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/check.yml)
 [![Update apps](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/update-apps.yml/badge.svg)](https://github.com/kshanxs/kshanxs-umbrel-store/actions/workflows/update-apps.yml)
-![Store](https://img.shields.io/badge/store-1.0.0-6d5dfc)
-![Apps](https://img.shields.io/badge/apps-3-6d5dfc)
+![Store](https://img.shields.io/badge/store-1.1.0-6d5dfc)
+![Apps](https://img.shields.io/badge/apps-4-6d5dfc)
 ![umbrelOS](https://img.shields.io/badge/umbrelOS-1.x-5351FB)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -69,13 +69,24 @@ Apps that aren't in the official Umbrel App Store, packaged to install and updat
       <sub>By kshanxs: <a href="https://github.com/kshanxs/gp-sync">kshanxs/gp-sync</a> · uploads with <a href="https://github.com/xob0t/google_photos_mobile_client">gpmc</a> by xob0t</sub>
     </td>
   </tr>
+  <tr>
+    <td width="80" align="center">
+      <img src="kshan-downloads-keeper/icon.svg" width="56" alt="Downloads Keeper icon">
+    </td>
+    <td>
+      <b><a href="kshan-downloads-keeper">Downloads Keeper</a></b> &nbsp; <img src="https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fkshanxs%2Fkshanxs-umbrel-store%2Fmain%2Fkshan-downloads-keeper%2Fumbrel-app.yml&query=%24.version&label=version&color=2f6f5e" alt="version"><br>
+      Keeps your Downloads folder sorted: movies to Radarr, shows to Sonarr, filed for Jellyfin.
+      Includes Recyclarr and a Transmission login for phone apps. Needs Transmission, Radarr and Sonarr.<br>
+      <sub>By kshanxs: <a href="https://github.com/kshanxs/downloads-keeper">kshanxs/downloads-keeper</a> · quality profiles with <a href="https://github.com/recyclarr/recyclarr">Recyclarr</a></sub>
+    </td>
+  </tr>
 </table>
 
 ## Updates
 
 - **Every hour**, a GitHub Action checks each app's upstream image (Docker Hub or ghcr.io). When
   there is a new release, it updates the app's version, image (pinned by digest) and release notes
-  here by itself. GP Sync's notes come from its `CHANGELOG.md`.
+  here by itself. GP Sync's and Downloads Keeper's notes come from their `CHANGELOG.md`.
 - **Every 5 minutes**, your Umbrel checks this store. A new version shows up as an **Update** button on the app.
 - **You** click Update. umbrelOS does not install app updates by itself.
 
@@ -87,6 +98,7 @@ umbrel-app-store.yml        store id (kshan) and name
   umbrel-app.yml            name, version, description, port, icon, gallery
   docker-compose.yml        containers, with images pinned by digest
   hooks/                    optional scripts Umbrel runs (pre-install, pre-start, ...)
+  exports.sh                optional: environment Umbrel sets up on the host before the app starts
   update.yml                optional: upstream image to follow (Docker Hub or ghcr.io)
   icon.svg, gallery/        images shown in the App Store
 ```
@@ -107,6 +119,7 @@ kshanx's App is made and maintained by **[kshanxs](https://github.com/kshanxs)**
 | App | Made by | License |
 |---|---|---|
 | GP Sync | [kshanxs](https://github.com/kshanxs/gp-sync), using [gpmc](https://github.com/xob0t/google_photos_mobile_client) by xob0t | MIT |
+| Downloads Keeper | [kshanxs](https://github.com/kshanxs/downloads-keeper), with [Recyclarr](https://github.com/recyclarr/recyclarr) | MIT |
 | 9Router | [decolua](https://github.com/decolua/9router) | see upstream |
 | CLIProxyAPI | [router-for-me](https://github.com/router-for-me/CLIProxyAPI) | see upstream |
 
