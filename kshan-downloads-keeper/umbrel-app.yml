@@ -2,9 +2,9 @@ manifestVersion: 1
 id: kshan-downloads-keeper
 category: media
 name: Downloads Keeper
-version: "1.0.2"
+version: "1.0.3"
 tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
-icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.2
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.3
 description: >-
   Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
   to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
@@ -48,13 +48,14 @@ backupIgnore:
   - data/recyclarr/resources/*
   - data/recyclarr/logs/*
 releaseNotes: >-
-  Fixes from a review of 1.0.1. Media/Movies and Media/TV are made on every run, even while the
-  other apps are still starting, and a settings check that failed runs again a minute later instead
-  of an hour later. A pyLoad download is never moved while Radarr or Sonarr is still importing it,
-  and a slow import is no longer reported as done. Symlinks in Downloads are never followed: a
-  symlink in Media does not count as a copy of a torrent's file, and a download holding symlinks is
-  not handed to Radarr or Sonarr. Large files are no longer read in full to compare them; the
-  torrent's copy is kept instead. The phone password limit is stated in bytes, and DRY_RUN keeps no
-  state.
+  Fixes from reviews of 1.0.1 and 1.0.2. A slow Radarr or Sonarr import no longer holds up the
+  keeper: it is asked for once and checked every minute, a download is never moved while it is
+  still being imported, and one whose import failed stays in Downloads and is listed. Folders
+  holding a torrent's files are left alone, however deep the torrent saves. One app, torrent or
+  download that fails no longer stops the rest, and the settings check retries every minute without
+  rewriting the report. Media/Movies and Media/TV are made on every run, even without a Radarr key.
+  Symlinks in Downloads are never followed, and a symlink in Media does not count as a copy. Large
+  files are no longer read in full to compare them. The phone password limit is stated in bytes, and
+  DRY_RUN keeps no state.
 submitter: kshanxs
 submission: https://github.com/kshanxs/kshanxs-umbrel-store
