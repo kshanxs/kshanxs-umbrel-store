@@ -9,7 +9,7 @@ services:
   web:
     # The keeper and its page. All code ships inside this image; the store's update check moves this
     # line to each new release (Umbrel updates only copy this file, exports.sh, umbrel-app.yml and hooks).
-    image: ghcr.io/kshanxs/downloads-keeper:1.0.0@sha256:84e5316d9c3a13d10a8f025ddb3512f64de2708be69838e6591d2de2a747d134
+    image: ghcr.io/kshanxs/downloads-keeper:1.0.1@sha256:6d8cdc37bd73be3d9e424745f8b9b71bb379c8b3a5e3f9e990bbf1a96c90fb33
     restart: on-failure
     environment:
       # API keys Umbrel read from those apps' config.xml when this app started (exports.sh).
@@ -37,7 +37,8 @@ services:
 
   transmission-remote:
     # Transmission with its own login on port 9092, for phone apps (Umbrel's app proxy only accepts
-    # Umbrel sessions). The login is set on the app's page: data/transmission-remote/htpasswd, which
+    # Umbrel sessions). Plain HTTP on every interface: meant for use over Tailscale. Binding it to one
+    # address would stop the app from starting whenever that address is missing (Tailscale not up yet). The login is set on the app's page: data/transmission-remote/htpasswd, which
     # nginx reads on every request. The config has no $ so Umbrel's compose handling leaves it alone.
     image: nginx:1.30.9-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
     restart: on-failure

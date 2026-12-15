@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1
+
+- Downloads Keeper 1.0.1, with fixes from a review of 1.0.0. After seeding, a torrent's files are
+  deleted only when the library has a copy of every one. Leftovers after an import move to Files
+  instead of being deleted. The report in Downloads is never followed through a symlink. Media/Movies
+  and Media/TV are created before Radarr and Sonarr use them. The phone password is capped at 256
+  bytes, and a damaged state.json no longer stops the app.
+- Downloads Keeper's description now says that port 9092 is plain HTTP, to be used over Tailscale.
+
 ## 1.1.0
 
 - New app: Downloads Keeper 1.0.0. Keeps the Umbrel Downloads folder sorted for Radarr, Sonarr and
