@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.2
+
+- Downloads Keeper 1.0.3, with fixes from reviews of 1.0.1 and 1.0.2 (1.0.2 was never offered here).
+  A slow Radarr or Sonarr import is asked for once and checked every minute instead of holding up the
+  keeper. A download is never moved while it is being imported, and one whose import failed stays in
+  Downloads. Folders holding a torrent's files are left alone at any depth. One failing app, torrent or
+  download no longer stops the rest, and the report keeps its own hour. Media/Movies and Media/TV are
+  made on every run. Symlinks are never followed, large same-name files are no longer read in full, the
+  phone password limit is stated in bytes, and DRY_RUN keeps no state.
+
 ## 1.1.1
 
 - Downloads Keeper 1.0.1, with fixes from a review of 1.0.0. After seeding, a torrent's files are
