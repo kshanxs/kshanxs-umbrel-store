@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.4
+
+- Downloads Keeper 1.0.5: the page is four tabs, each about one screen, and the new keeper command
+  (with an MCP server) lets you or an agent see what needs you, run, retry or dismiss, and save a key.
+
 ## 1.1.3
 
 - Downloads Keeper 1.0.4, built on 1.0.3: a page that explains itself. It shows how the apps connect
