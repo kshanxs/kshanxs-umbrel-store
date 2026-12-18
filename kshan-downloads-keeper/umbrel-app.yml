@@ -2,9 +2,9 @@ manifestVersion: 1
 id: kshan-downloads-keeper
 category: media
 name: Downloads Keeper
-version: "1.0.5"
+version: "1.0.6"
 tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
-icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.5
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.6
 description: >-
   Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
   to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
@@ -48,12 +48,9 @@ backupIgnore:
   - data/recyclarr/resources/*
   - data/recyclarr/logs/*
 releaseNotes: >-
-  A page you do not have to scroll: four tabs (Overview, Activity, How it works, Settings), each about
-  one screen. The Overview shows what needs you, one line each until you tap it, beside a tile per app
-  and the latest events. New: the keeper command, for you and for AI agents. It shows the same status
-  with an id for each thing that needs you, runs the keeper now, retries or dismisses an entry and saves
-  an API key, and works as an MCP server. Run it on your Umbrel with
-  python3 ~/umbrel/app-data/kshan-downloads-keeper/data/cli/keeper status. This version also has
-  1.0.4's self-explaining page and 1.0.3's fixes.
+  One page instead of four tabs, with a live, interactive flowchart of how the keeper works: tap any step
+  to see what happens there and what is in it now, or follow one download along its path. New: a movie or
+  show you add in qBittorrent without the Radarr or Sonarr category no longer goes unnoticed. It is listed
+  under Needs you, with where to import it, until it is in your library.
 submitter: kshanxs
 submission: https://github.com/kshanxs/kshanxs-umbrel-store
