@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.6
+
+- Downloads Keeper 1.0.7: movies and shows added in qBittorrent with the radarr or tv-sonarr category are
+  imported into the library, and the keeper creates both categories in qBittorrent.
+
 ## 1.1.5
 
 - Downloads Keeper 1.0.6: one page with a live, interactive flowchart, and qBittorrent movies and shows
