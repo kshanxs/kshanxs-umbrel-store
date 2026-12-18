@@ -2,9 +2,9 @@ manifestVersion: 1
 id: kshan-downloads-keeper
 category: media
 name: Downloads Keeper
-version: "1.0.6"
+version: "1.0.7"
 tagline: Keep Downloads sorted for Radarr, Sonarr and Jellyfin
-icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.6
+icon: https://cdn.jsdelivr.net/gh/kshanxs/kshanxs-umbrel-store@main/kshan-downloads-keeper/icon.svg?v=1.0.7
 description: >-
   Downloads Keeper keeps your Umbrel Downloads folder sorted. Every movie you add in Transmission goes
   to Radarr and every TV show to Sonarr, which file them into Media/Movies and Media/TV for Jellyfin
@@ -48,9 +48,9 @@ backupIgnore:
   - data/recyclarr/resources/*
   - data/recyclarr/logs/*
 releaseNotes: >-
-  One page instead of four tabs, with a live, interactive flowchart of how the keeper works: tap any step
-  to see what happens there and what is in it now, or follow one download along its path. New: a movie or
-  show you add in qBittorrent without the Radarr or Sonarr category no longer goes unnoticed. It is listed
-  under Needs you, with where to import it, until it is in your library.
+  Movies and shows you add in qBittorrent now reach Jellyfin too: give them the radarr (movies) or
+  tv-sonarr (shows) category and the keeper imports them through Radarr or Sonarr once they finish, while
+  qBittorrent keeps seeding. The keeper creates both categories in qBittorrent for you. Downloads with
+  any other category, or none, are left alone.
 submitter: kshanxs
 submission: https://github.com/kshanxs/kshanxs-umbrel-store
