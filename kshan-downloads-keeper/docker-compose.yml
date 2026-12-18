@@ -9,7 +9,7 @@ services:
   web:
     # The keeper and its page. All code ships inside this image; the store's update check moves this
     # line to each new release (Umbrel updates only copy this file, exports.sh, umbrel-app.yml and hooks).
-    image: ghcr.io/kshanxs/downloads-keeper:1.0.5@sha256:00e3afe2dc54fd75a57e41a38ac5403ee4f9ab808c8fbebb2508f723da73f2d9
+    image: ghcr.io/kshanxs/downloads-keeper:1.0.6@sha256:4f84acd38cbf004912deca5dc6c4bdccc384bf653c093a3da7c5e321a3f8e1e0
     restart: on-failure
     environment:
       # API keys Umbrel read from those apps' config.xml when this app started (exports.sh).

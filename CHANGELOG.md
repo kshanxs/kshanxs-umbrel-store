@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.5
+
+- Downloads Keeper 1.0.6: one page with a live, interactive flowchart, and qBittorrent movies and shows
+  added without a category are listed under Needs you instead of going unnoticed.
+
 ## 1.1.4
 
 - Downloads Keeper 1.0.5: the page is four tabs, each about one screen, and the new keeper command
